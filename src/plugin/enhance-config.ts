@@ -1,7 +1,7 @@
 import { promises as fs } from 'node:fs'
 import path from 'node:path'
 import { xdgData } from 'xdg-basedir'
-import { ToastNotifier } from '../ui/toast-notifier'
+import { ToastNotifier } from '../ui/tui/toast-notifier'
 import { normalizeProviderOriginForCache, discoverModelsFromProvider, canDiscoverModels, DEFAULT_REQUEST_TIMEOUT_MS } from '../utils/openai-compatible-api'
 import { isDiscoveredRawModel } from '../core/model-types'
 import { type ModelEnricher } from '../utils/model-info'

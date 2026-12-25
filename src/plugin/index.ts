@@ -1,5 +1,5 @@
 import type { Plugin, PluginInput, PluginOptions } from "@opencode-ai/plugin"
-import { ToastNotifier } from '../ui/toast-notifier'
+import { ToastNotifier } from '../ui/tui/toast-notifier'
 import { createConfigHook } from './config-hook'
 import { createEventHook } from './event-hook'
 import { createPluginLogger } from './logger'

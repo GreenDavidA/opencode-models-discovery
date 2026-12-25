@@ -18,12 +18,14 @@
     "./tui": {
       "types": "./types/tui.d.ts",
       "default": "./dist/tui.js"
-    }
+    },
+    "./gui-experimental": "./src/ui/gui/plugin.toml"
   },
   "files": [
     "dist/*.js",
     "dist/THIRD-PARTY-NOTICES.md",
-    "types"
+    "types",
+    "src/ui/gui"
   ],
   "scripts": {
     "typecheck": "tsc --noEmit",

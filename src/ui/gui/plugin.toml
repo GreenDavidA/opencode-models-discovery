@@ -1,0 +1,8 @@
+#:schema plugin.schema.json
+id = "models-discovery-gui"
+name = "Models Discovery Desktop Console"
+version = "0.1.0"
+contract = "1.22"
+description = "Desktop console for the opencode-models-discovery plugin: browse providers and models, refresh discovery, inspect and clear caches, manage model overrides."
+entry = "init.ts"
+capabilities = ["server-rpc"]

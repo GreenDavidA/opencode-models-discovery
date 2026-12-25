@@ -1,6 +1,6 @@
 import { validateHookInput } from '../utils/validation'
 import { isToastReadyEvent, type LegacyGlobalConfigWarningController } from './legacy-config-warning'
-import { ToastNotifier } from '../ui/toast-notifier'
+import { ToastNotifier } from '../ui/tui/toast-notifier'
 import type { PluginLogger } from './logger'
 
 export function createEventHook(

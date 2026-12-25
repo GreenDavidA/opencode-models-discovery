@@ -1,4 +1,4 @@
-import { ToastNotifier } from '../ui/toast-notifier'
+import { ToastNotifier } from '../ui/tui/toast-notifier'
 import { validateConfig } from '../utils/validation'
 import { enhanceConfig } from './enhance-config'
 import { hasLegacyGlobalDiscoveryConfig } from '../types/plugin-config'

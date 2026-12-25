@@ -1,4 +1,4 @@
-import { ToastNotifier } from '../ui/toast-notifier'
+import { ToastNotifier } from '../ui/tui/toast-notifier'
 import type { PluginLogger } from './logger'
 
 const LEGACY_GLOBAL_CONFIG_WARNING = 'Global opencode-models-discovery config is no longer applied in v1.0.0. Move settings to provider.<name>.options.modelsDiscovery or run /models-discovery:migrate.'
